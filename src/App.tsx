@@ -157,17 +157,22 @@ function Mistakes({ list, criteria }: Data) {
   </>;
 }
 
-function Home({ list, all }: Data) {
-  const [mode, setMode] = useState<'learn' | 'practice'>('practice');
-  const saved = loadProgress().scenarios;
+function Home() {
+  const items: [string, string, string, boolean][] = [['/learn', 'Навчання', 'з підказками', true], ['/practice', 'Практика', 'самостійно', true], ['/exam', 'Іспит', '5 задач', false], ['/speed', 'На швидкість', '10 задач', false], ['/mass', 'Масове сортування', '5 постраждалих', false], ['/mistakes', 'Мої помилки', 'повторення', false], ['/progress', 'Мій прогрес', 'статистика', false], ['/admin', 'Адміністратор', 'задачі', false]];
   return <>
     <h1 className="text-2xl font-extrabold">Тренажер медичного сортування</h1>
-    <div className="grid grid-cols-2 gap-2">{(['practice', 'learn'] as const).map(m => <button key={m} aria-pressed={mode === m} className={`btn ${mode === m ? 'bg-teal-400 text-slate-900' : ''}`} onClick={() => setMode(m)}>{m === 'learn' ? 'Навчання' : 'Практика'}</button>)}</div>
-    <div className="grid grid-cols-2 gap-x-2">{[['/exam', 'Іспит'], ['/mass', 'Масове сортування'], ['/mistakes', 'Мої помилки'], ['/progress', 'Мій прогрес']].map(([to, t]) => <Link key={to} className="btn min-h-[72px]" to={to}>{t}</Link>)}</div>
-    <Link className="btn" to="/speed">На швидкість: 10 постраждалих</Link>
-    <Link className="btn" to="/admin">Панель адміністратора</Link>
+    <div className="grid grid-cols-2 gap-x-2">{items.map(([to, t, hint, main]) => <Link key={to} to={to} className={`btn min-h-[84px] flex-col ${main ? 'bg-teal-400 text-slate-900' : ''}`}><span>{t}</span><span className="text-xs font-normal opacity-80">{hint}</span></Link>)}</div>
+  </>;
+}
+
+function TaskList({ list, all, mode }: Data & { mode: 'learn' | 'practice' }) {
+  const saved = loadProgress().scenarios;
+  return <>
+    <h2 className="text-xl font-bold mt-3">{mode === 'learn' ? 'Навчання' : 'Практика'}</h2>
+    <p className="text-slate-400">{mode === 'learn' ? 'Покроково, з поясненнями та блок-схемою.' : 'Самостійно: огляд, дії та категорія.'} Оберіть задачу.</p>
+    {list.length > 0 && <Link className="btn bg-teal-400 text-slate-900" to={`/${mode}/${list[Math.floor(Math.random() * list.length)].id}`}>Випадкова задача</Link>}
     {(['start', 'jumpstart'] as const).map(g => <section key={g}>
-      <h2 className="mt-5 font-bold">{g === 'start' ? 'START, дорослі' : 'JumpSTART, діти'}</h2>
+      <h3 className="mt-5 font-bold">{g === 'start' ? 'START, дорослі' : 'JumpSTART, діти'}</h3>
       <div className="grid grid-cols-5 gap-x-2">{list.filter(s => s.algorithm === g).map(s => <Link key={s.id} aria-label={`Задача ${all.indexOf(s) + 1}`} to={`/${mode}/${s.id}`} className={`btn ${saved[s.id] ? (saved[s.id].correct ? 'border-teal-400 text-teal-400' : 'border-amber-500 text-amber-500') : ''}`}>{all.indexOf(s) + 1}</Link>)}</div>
     </section>)}
   </>;
@@ -185,7 +190,9 @@ function Pages(d: Data & { extra: Scenario[]; onChange: () => void }) {
   return <>
     {pathname !== '/' && <Link to="/">← На головну</Link>}
     <Routes key={pathname}>
-      <Route path="/" element={<Home {...d} />} />
+      <Route path="/" element={<Home />} />
+      <Route path="/learn" element={<TaskList {...d} mode="learn" />} />
+      <Route path="/practice" element={<TaskList {...d} mode="practice" />} />
       <Route path="/exam" element={<Session {...d} />} />
       <Route path="/speed" element={<Session {...d} speed />} />
       <Route path="/mass" element={<Session {...d} mass />} />
