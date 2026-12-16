@@ -1,0 +1,1287 @@
+[
+ {
+  "id": "s01",
+  "age": 30,
+  "title": "Порізи після вибуху",
+  "description": "Ходить, поверхневі порізи.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 18,
+   "pulse": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "explosion",
+  "difficulty": 1,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s02",
+  "age": 45,
+  "title": "Вивих плеча",
+  "description": "Ходить, притримує руку.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 18,
+   "pulse": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 1,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s03",
+  "age": 35,
+  "title": "Перелом стегна",
+  "description": "Не ходить. ЧД 20, радіальний пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 20,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s04",
+  "age": 28,
+  "title": "Межова частота",
+  "description": "Не ходить. ЧД 30, пульс є, КН 2 с, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 30,
+   "crt": 2,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s05",
+  "age": 40,
+  "title": "Під завалами",
+  "description": "Не ходить. ЧД 34.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 34,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "building_collapse",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s06",
+  "age": 52,
+  "title": "ДТП",
+  "description": "Не ходить. ЧД 24, радіальний пульс відсутній.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": false,
+   "rr": 24,
+   "crt": 3,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "traffic_accident",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s07",
+  "age": 33,
+  "title": "Травма голови",
+  "description": "Не ходить. ЧД 18, пульс є, КН 1 с, команд не виконує.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 18,
+   "crt": 1,
+   "cmd": false
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s08",
+  "age": 47,
+  "title": "Масивна кровотеча",
+  "description": "Не ходить. Кровотеча зі стегна, ЧД 36.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 36,
+   "bleed": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s09",
+  "age": 60,
+  "title": "Апное",
+  "description": "Не дихає і після відкриття дихальних шляхів.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no"
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s10",
+  "age": 25,
+  "title": "Апное після удару",
+  "description": "Не дихає; після відкриття дихальних шляхів задихав.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "reposition"
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "j01",
+  "age": 5,
+  "title": "Забої",
+  "description": "Ходить, незначні забої.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 24,
+   "pulse": true,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 1,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j02",
+  "age": 6,
+  "title": "Травма ноги",
+  "description": "Не ходить. ЧД 30, пульс є, при тямі.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 30,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j03",
+  "age": 3,
+  "title": "Рідке дихання",
+  "description": "Не ходить. ЧД 10.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 10,
+   "avpu": "V"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j04",
+  "age": 7,
+  "title": "Без реакції",
+  "description": "Не ходить. ЧД 24, пульс є, не реагує навіть на біль.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 24,
+   "avpu": "U"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j05",
+  "age": 4,
+  "title": "Апное з пульсом",
+  "description": "Апное і після відкриття шляхів, пульс є. Після 5 вдихів задихала.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "breaths",
+   "pulse": true
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j06",
+  "age": 6,
+  "title": "Вдихи без ефекту",
+  "description": "Апное, пульс є. Після 5 вдихів не дихає.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no",
+   "pulse": true
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j07",
+  "age": 3,
+  "title": "Апное без пульсу",
+  "description": "Апное і після відкриття шляхів, пульсу немає.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no",
+   "pulse": false
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j08",
+  "age": 2,
+  "title": "Відкриття шляхів",
+  "description": "Не дихала; після відкриття шляхів задихала.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "reposition"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "s11",
+  "age": 22,
+  "title": "Опік кисті",
+  "description": "Ходить, невеликий опік кисті після пожежі.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 18,
+   "pulse": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "fire",
+  "difficulty": 1,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s12",
+  "age": 58,
+  "title": "Забої",
+  "description": "Ходить, забої після аварії потяга.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 18,
+   "pulse": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "train_crash",
+  "difficulty": 1,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s13",
+  "age": 31,
+  "title": "Гостра реакція на стрес",
+  "description": "Ходить, плаче, видимих травм немає.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 18,
+   "pulse": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 1,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s14",
+  "age": 41,
+  "title": "Поранення склом",
+  "description": "Ходить, неглибокі порізи після удару дрона.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 18,
+   "pulse": true,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "drone_strike",
+  "difficulty": 1,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s15",
+  "age": 44,
+  "title": "Травма живота",
+  "description": "Не ходить. ЧД 22, пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 22,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s16",
+  "age": 29,
+  "title": "Опіки тулуба",
+  "description": "Не ходить. Опіки близько 20% тіла, ЧД 24, пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 24,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "fire",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s17",
+  "age": 36,
+  "title": "Травма голови, при тямі",
+  "description": "Не ходить. ЧД 16, пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 16,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s18",
+  "age": 63,
+  "title": "Множинні переломи",
+  "description": "Не ходить. ЧД 26, пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 26,
+   "crt": 2,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s19",
+  "age": 38,
+  "title": "Поранення грудної клітки",
+  "description": "Не ходить. ЧД 28, пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 28,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s20",
+  "age": 50,
+  "title": "Вивих стегна",
+  "description": "Не ходить. ЧД 18, пульс є, виконує команди.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 18,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s21",
+  "age": 27,
+  "title": "Ледь вище порога",
+  "description": "Не ходить. ЧД 31, пульс є.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 31,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s22",
+  "age": 55,
+  "title": "Повільне наповнення",
+  "description": "Не ходить. ЧД 22, пульс слабкий, але є, капілярне наповнення 4 с.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 22,
+   "crt": 4,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s23",
+  "age": 34,
+  "title": "Опік дихальних шляхів",
+  "description": "Не ходить. Кіптява в роті, ЧД 38.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 38,
+   "crt": 1,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "fire",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s24",
+  "age": 43,
+  "title": "Травматична ампутація",
+  "description": "Не ходить. Ампутація гомілки з кровотечею, ЧД 26, радіального пульсу немає.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": false,
+   "rr": 26,
+   "crt": 3,
+   "cmd": true,
+   "bleed": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s25",
+  "age": 48,
+  "title": "Хімічне ураження",
+  "description": "Не ходить. ЧД 24, пульс є, не виконує команд.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 24,
+   "crt": 1,
+   "cmd": false
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "chemical",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s26",
+  "age": 39,
+  "title": "Комбінована травма",
+  "description": "Не ходить. Опіки та перелом, ЧД 40.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 40,
+   "crt": 3,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "fire",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s27",
+  "age": 67,
+  "title": "Розчавлення грудної клітки",
+  "description": "Не дихає й після відкриття дихальних шляхів.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no"
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s28",
+  "age": 45,
+  "title": "Апное після пожежі",
+  "description": "Великі опіки. Не дихає й після відкриття дихальних шляхів.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no"
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "fire",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s29",
+  "age": 53,
+  "title": "Апное під уламками",
+  "description": "Не дихає, відкриття дихальних шляхів не допомогло.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no"
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "building_collapse",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s30",
+  "age": 24,
+  "title": "Апное після вибуху",
+  "description": "Дихання немає й після відкриття дихальних шляхів.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no"
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "explosion",
+  "difficulty": 2,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "j09",
+  "age": 3,
+  "title": "Подряпини",
+  "description": "Ходить, подряпини на руках.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 24,
+   "pulse": true,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 1,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j10",
+  "age": 7,
+  "title": "Легкий опік",
+  "description": "Ходить, невеликий опік передпліччя.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 24,
+   "pulse": true,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "fire",
+  "difficulty": 1,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j11",
+  "age": 6,
+  "title": "Переляк",
+  "description": "Ходить, плаче, травм не видно.",
+  "expected": "MINOR",
+  "patient": {
+   "walk": true,
+   "br": "yes",
+   "rr": 24,
+   "pulse": true,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 1,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j12",
+  "age": 4,
+  "title": "Біль у животі",
+  "description": "Не ходить. ЧД 25, пульс є, реагує на голос.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 25,
+   "avpu": "V"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j13",
+  "age": 8,
+  "title": "Перелом гомілки",
+  "description": "Не ходить. ЧД 35, пульс є, на біль відсмикує руку.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 35,
+   "avpu": "P_appropriate"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j14",
+  "age": 2,
+  "title": "Забій голови",
+  "description": "Не ходить. ЧД 30, пульс є, при тямі.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 30,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j15",
+  "age": 5,
+  "title": "Межова частота",
+  "description": "Не ходить. ЧД 45, пульс є, при тямі.",
+  "expected": "DELAYED",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 45,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 3,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j16",
+  "age": 6,
+  "title": "Часте дихання",
+  "description": "Не ходить. ЧД 50.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 50,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j17",
+  "age": 5,
+  "title": "Немає пульсу",
+  "description": "Не ходить. ЧД 30, периферичного пульсу немає.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": false,
+   "rr": 30,
+   "avpu": "V"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j18",
+  "age": 2,
+  "title": "Патологічна поза",
+  "description": "Не ходить. ЧД 28, пульс є, на біль випрямляє кінцівки.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "rr": 28,
+   "avpu": "P_inappropriate"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j19",
+  "age": 8,
+  "title": "Зупинка дихання",
+  "description": "Апное й після відкриття шляхів, пульс є. Після 5 вдихів задихав.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "breaths",
+   "pulse": true
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j20",
+  "age": 1,
+  "title": "Немовля без пульсу",
+  "description": "Апное й після відкриття шляхів, пульсу немає.",
+  "expected": "EXPECTANT",
+  "patient": {
+   "walk": false,
+   "br": "no",
+   "pulse": false
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 2,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "s31",
+  "age": 26,
+  "title": "Осколкове поранення стегна",
+  "description": "Не ходить. Масивна кровотеча зі стегна, ЧД 32.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "bleed": true,
+   "rr": 32,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s32",
+  "age": 42,
+  "title": "Рана передпліччя",
+  "description": "Не ходить. Масивна кровотеча з руки, радіального пульсу немає.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": false,
+   "bleed": true,
+   "rr": 22,
+   "crt": 3,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s33",
+  "age": 35,
+  "title": "Кровотеча після обвалу",
+  "description": "Не ходить. Масивна кровотеча з гомілки, капілярне наповнення 3 с.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "bleed": true,
+   "rr": 22,
+   "crt": 3,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s34",
+  "age": 51,
+  "title": "Поранення ноги та голови",
+  "description": "Не ходить. Масивна кровотеча з ноги, команд не виконує.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "bleed": true,
+   "rr": 22,
+   "crt": 1.5,
+   "cmd": false
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s35",
+  "age": 29,
+  "title": "Відрив кисті",
+  "description": "Не ходить. Масивна кровотеча, ЧД 34.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "bleed": true,
+   "rr": 34,
+   "crt": 1.5,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "s36",
+  "age": 62,
+  "title": "Травма в цеху",
+  "description": "Не ходить. Масивна кровотеча з плеча, радіального пульсу немає.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": false,
+   "bleed": true,
+   "rr": 22,
+   "crt": 4,
+   "cmd": true
+  },
+  "status": "DEMO",
+  "algorithm": "start",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Benson-1996",
+   "CHEMM-START"
+  ]
+ },
+ {
+  "id": "j21",
+  "age": 7,
+  "title": "Поранення гомілки",
+  "description": "Не ходить. Масивна кровотеча з ноги, ЧД 50.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": true,
+   "bleed": true,
+   "rr": 50,
+   "avpu": "A"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ },
+ {
+  "id": "j22",
+  "age": 5,
+  "title": "Поранення руки",
+  "description": "Не ходить. Масивна кровотеча з руки, периферичного пульсу немає.",
+  "expected": "IMMEDIATE",
+  "patient": {
+   "walk": false,
+   "br": "yes",
+   "pulse": false,
+   "bleed": true,
+   "rr": 30,
+   "avpu": "V"
+  },
+  "status": "DEMO",
+  "algorithm": "jumpstart",
+  "event_type": "combined",
+  "difficulty": 4,
+  "source_references": [
+   "Romig-2002",
+   "REMM-JumpSTART"
+  ]
+ }
+]
